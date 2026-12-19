@@ -176,7 +176,7 @@ export default function App() {
   const progressRef = useRef(null);
   const [activeSection, setActiveSection] = useState("");
   const [theme, setTheme] = useState(getPreferredTheme);
-  const resumeHref = `${import.meta.env.BASE_URL}resume.pdf`;
+  const resumeHref = `${import.meta.env.BASE_URL}AMRUTA_RESUME.pdf`;
 
   const year = useMemo(() => new Date().getFullYear(), []);
 
